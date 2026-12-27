@@ -37,7 +37,7 @@ sequenceDiagram
   Note over P: Check context and mandate<br/>Bind verified shares and minimum proceeds
   P-->>A: flowKey
   Note over P: Use the bound share count and enforce minimum proceeds
-  P-->>E: approve GA1 for ownedShares;<br/>Bundler3.multicall(GA1.erc4626Redeem(...))
+  P-->>E: approve GA1 for ownedShares#59;<br/>Bundler3.multicall(GA1.erc4626Redeem(...))
   Note over P,E: Batched calls run through the remote account<br/>Encoding, Axelar delivery and router dispatch elided
   Note over E: Full liquidity and unchanged shares<br/>Redeem yields 100.25 USDC in this account
   E-->>P: success
